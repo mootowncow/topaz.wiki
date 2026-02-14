@@ -1,5 +1,2 @@
 Patch Notes
-- 1
-- 2
-- 3
-- 4
+* * Reduced the damage cap of Atonement to 450 (Pre-killer bonuses, bdt, etc).
