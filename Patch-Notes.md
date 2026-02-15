@@ -6,3 +6,5 @@ Patch Notes (2/13/2026)
 * Assassin now once again requires THF 60.
 * Conspirator duration reduced to 1m (was 5m).
 * Charm used by monsters is now Water element.
+* Level 75 Two-Hours are no longer reset on job change.
+* Conal Monster TP moves now properly do not hit multiple targets on opposite sides of the mob if hate is pulled the second the mob starts charging the TP move.
