@@ -1,8 +1,9 @@
-> Patch Notes (2/15/2026)
+> Patch Notes 
+(2/15/2026)
 *Signet no longer grants an Evasion or PDT bonus vs EM or lower targets you are currently auto-attack engaged to.
 *THF Collaborate Stoneskin / Magic Stoneskin effectiveness reduced to enmity transferred / 20 (was / 10)
 
-> Patch Notes (2/13/2026)
+(2/13/2026)
 * Reduced the damage cap of Atonement to 450 (Pre-killer bonuses, bdt, etc).
 * Kupipi's AI curing AI has been improved and will now downrank cures and avoid over healing
 * Players will no longer be stuck in "ranged state" which locks your LAC gear after trying to use /ra on a target out of range / LOS / paralyzed.
