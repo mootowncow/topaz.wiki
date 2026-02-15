@@ -1,6 +1,7 @@
 (2/15/2026)
 * Signet no longer grants an Evasion or PDT bonus vs EM or lower targets you are currently auto-attack engaged to.
 * THF Collaborate Stoneskin / Magic Stoneskin effectiveness reduced to enmity transferred / 20 (was / 10)
+* Ten of Hearts (JP Camp) are now DRK/DRK mobs. (were RDM/RDM)
 
 (2/13/2026)
 * Reduced the damage cap of Atonement to 450 (Pre-killer bonuses, bdt, etc).
