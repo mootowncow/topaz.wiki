@@ -5,3 +5,4 @@ Patch Notes (2/13/2026)
 * Monster suicide TP moves now go off even if no targets are in range.
 * Assassin now once again requires THF 60.
 * Conspirator duration reduced to 1m (was 5m).
+* Charm used by monsters is now Water element.
