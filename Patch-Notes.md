@@ -1,4 +1,5 @@
-> Patch Notes 
+Patch Notes 
+
 (2/15/2026)
 *Signet no longer grants an Evasion or PDT bonus vs EM or lower targets you are currently auto-attack engaged to.
 *THF Collaborate Stoneskin / Magic Stoneskin effectiveness reduced to enmity transferred / 20 (was / 10)
