@@ -1,4 +1,6 @@
 Patch Notes 
+***
+
 
 (2/15/2026)
 * Signet no longer grants an Evasion or PDT bonus vs EM or lower targets you are currently auto-attack engaged to.
