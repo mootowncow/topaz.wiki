@@ -1,4 +1,5 @@
 (2/15/2026)
+* Mobs now properly face their target when executing TP moves.
 * Signet in Conquest areas no longer grants an Evasion or PDT bonus vs EM or lower targets you are currently auto-attack engaged to.
 * THF Collaborate Stoneskin / Magic Stoneskin effectiveness reduced to enmity transferred / 20 (was / 10)
 * Ten of Hearts (JP Camp) are now DRK/DRK mobs. (were RDM/RDM)
