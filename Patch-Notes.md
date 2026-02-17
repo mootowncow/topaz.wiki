@@ -1,7 +1,8 @@
 (2/17/2026)
-** Monster TP move miss messages now show the skill being used. 
-** First hit bonus on mob / pet TP moves is now properly calculated as +100 accuracy instead of +50% HIT rate.
-** Knockbacks properly do not work if absorbed by shadows / evaded / missed. (There is a client bug making this not 100% accurate, however)
+* Monster TP move miss messages now show the skill being used. 
+* First hit bonus on mob / pet TP moves is now properly calculated as +100 accuracy instead of +50% HIT rate.
+* Knockbacks properly do not work if absorbed by shadows / evaded / missed. (There is a client bug making this not 100% accurate, however)
+* Animated Shields now use the proper TP moves.
 
 (2/15/2026)
 * Mobs now properly face their target when executing TP moves.
