@@ -7,6 +7,8 @@
 * Shantotto will now use Subtle Sorcery off cooldown.
 * Aura Statues by Ullikummi are now level 83-84 (were 81-84). Other spawns are now 81-82.
 * Ro'Maeve spring water drop rate reduced to very rare (was rare).
+* Increased the potency of numerous level 1-50 weapon skills to encourage variety in weapon usage.
+ Should add weapon variety and not force jobs like THF and Ninja into into using Swords until level ~33 or DRKs into using Great Axe until 60
 
 (2/15/2026)
 * Mobs now properly face their target when executing TP moves.
