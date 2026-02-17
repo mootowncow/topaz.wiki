@@ -6,6 +6,7 @@
 * Subtle Sorcery cooldown category corrected to be retail accurate (will help addons track it).
 * Shantotto will now use Subtle Sorcery off cooldown.
 * Aura Statues by Ullikummi are now level 83-84 (were 81-84). Other spawns are now 81-82.
+* Ro'Maeve spring water drop rate reduced to very rare (was rare).
 
 (2/15/2026)
 * Mobs now properly face their target when executing TP moves.
