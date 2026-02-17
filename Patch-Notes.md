@@ -3,6 +3,7 @@
 * First hit bonus on mob / pet TP moves is now properly calculated as +100 accuracy instead of +50% HIT rate.
 * Knockbacks properly do not work if absorbed by shadows / evaded / missed. (There is a client bug making this not 100% accurate, however)
 * Animated Shields now use the proper TP moves.
+* Subtle Sorcery cooldown category corrected to be retail accurate (will help addons track it).
 * Shantotto will now use Subtle Sorcery off cooldown.
 * Aura Statues by Ullikummi are now level 83-84 (were 81-84). Other spawns are now 81-82.
 
