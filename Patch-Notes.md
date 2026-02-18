@@ -9,7 +9,7 @@
 * Ro'Maeve spring water drop rate reduced to very rare (was rare).
 * Increased the potency of numerous level 1-50 weapon skills to encourage variety in weapon usage.
  Should add weapon variety and not force jobs like THF and Ninja into into using Swords until level ~33 or DRKs into using Great Axe until 60.
-*  Batteilant_Bhoot's no longer use TP moves besides perdition if the target is out of range of perdition when the Bhoot is readying a TP move
+*  Batteilant Bhoot's no longer use TP moves besides perdition if the target is out of range of perdition when the Bhoot is readying a TP move
 
 (2/15/2026)
 * Mobs now properly face their target when executing TP moves.
