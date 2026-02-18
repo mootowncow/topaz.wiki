@@ -1,3 +1,6 @@
+(2/18/2026)
+* Barrage Turbine no longer errors due to an incorrect variable placement in it's lua file.
+
 (2/17/2026)
 * Monster TP move miss messages now show the skill being used. 
 * First hit bonus on mob / pet TP moves is now properly calculated as +100 accuracy instead of +50% HIT rate.
