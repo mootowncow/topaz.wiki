@@ -1,3 +1,8 @@
+(2/19/2026)
+* Siren no longer has 25% DA and is properly classified as an Avatar pet type.
+* Elemental Spirits are now properly classified as an Avatar pet type.
+* Player pets now properly get data for their petid in pet_list.sql and now ALWAYS have their correct pool stats (job, resists, etc) being assigned.
+
 (2/18/2026)
 * Barrage Turbine no longer errors due to an incorrect variable placement in it's lua file.
 
