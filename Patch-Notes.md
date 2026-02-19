@@ -1,5 +1,5 @@
 (2/19/2026)
-* Mob TP moves, Avatar Blood Pacts, and Automaton weapon skills have been rewritten into a single shared global. This also fixes numerous bugs.
+* Physical Mob TP moves, Avatar Blood Pacts, and Automaton weapon skills have been rewritten into a single shared global. This also fixes numerous bugs.
 * Jug pets Attack % bonuses have been reduced across the board.
 * Call Beast is now 5m cooldown again (was 3m).
 * Siren no longer has 25% DA and is properly classified as an Avatar pet type.
