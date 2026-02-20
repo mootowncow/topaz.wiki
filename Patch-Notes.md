@@ -1,3 +1,6 @@
+(2/20/2026)
+* All mob families attributes and DEF/EVA values updated based on retail testing. ALL pre-WotG mob families now have retail accurate STR | VIT | AGI | INT | MND | CHR , Defense and Evasion values. Most also have retail accurate DEX values.
+
 (2/19/2026)
 * Physical Mob TP moves, Avatar Blood Pacts, and Automaton weapon skills have been rewritten into a single shared global. This also fixes numerous bugs.
 * Jug pets Attack % bonuses have been reduced across the board.
