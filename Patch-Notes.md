@@ -1,3 +1,6 @@
+(2/23/2026)
+* The majority of Notorious Monsters now deal greatly increased magic damage based on retail testing. (This is just adding magic attack bonus to them)
+
 (2/20/2026)
 * All mob families attributes, DEF/EVA, delay, and weapon damage values updated based on retail testing. ALL pre-WotG mob families now have retail accurate STR | VIT | AGI | INT | MND | CHR , Defense, Evasion, delay and weapon damage values. Most also have retail accurate DEX values.
 * WAR or /WAR Jug pets now only have 10% Double Attack (was 25% - same as mobs)
