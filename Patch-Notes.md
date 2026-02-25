@@ -1,6 +1,6 @@
 (2/25/2026)
 * Improved the AI for trusts that stand back and keep distance when they pull aggro.
-* Max HP Boost / Yonin now keep targets HP at the same percent after adding the increased HP
+* Max HP Boost / Yonin now keep targets HP at the same percent after adding the increased HP.
 * Monster interrupted TP moves now only reduce their TP by 1/3rd (was 1500).
 * NIN tuning:
 *     Removed 2 DW traits (same as 75 era now).
