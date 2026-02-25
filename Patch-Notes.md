@@ -1,3 +1,8 @@
+(2/25/2026)
+* Max HP Boost / Yonin now keep targets HP at the same percent after adding the increased HP
+* NIN tuning:
+>Removed 2 DW traits (same as 75 era now), removed accuracy bonus traits (same as 75 era now).
+
 (2/23/2026)
 * The majority of Notorious Monsters now deal greatly increased magic damage based on retail testing. (This is just adding magic attack bonus to them)
 
