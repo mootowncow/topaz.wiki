@@ -6,7 +6,7 @@
 *     Removed 2 DW traits (same as 75 era now).
 *     Removed accuracy bonus traits (same as 75 era now).
 *     Utsusemi: San has been removed from the drop tables and is once again 100 Job Points to learn.
-*     Myoushu: Ichi and Kakka: Ichi cast times increased to 4 seconds.
+*     Myoshu: Ichi and Kakka: Ichi cast times increased to 4 seconds.
 *     Aisha: Ichi and Yurin: Ichi cast times increased to 2 seconds.
 *     Yurin: Ichi is now Evasion Down (-20).
 *     Kakka: Ichi is now Store TP (+10).
