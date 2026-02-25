@@ -1,15 +1,16 @@
 (2/25/2026)
 * Max HP Boost / Yonin now keep targets HP at the same percent after adding the increased HP
+* Monster interrupted TP moves now only reduce their TP by 1/3rd (was 1500).
 * NIN tuning:
-*     Removed 2 DW traits (same as 75 era now).
-*     Removed accuracy bonus traits (same as 75 era now).
-*     Utsusemi: San has been removed from the drop tables and is once again 100 Job Points to learn.
-*     Myoushu: Ichi and Kakka: Ichi cast times increased to 4 seconds.
-*     Aisha: Ichi and Yurin: Ichi cast times increased to 2 seconds.
-*     Yurin: Ichi is now Evasion Down (-20).
-*     Kakka: Ichi is now Store TP (+10).
-*     Gekka: Ichi and Yain: Ichi have been added. They are +/- 15 Enmity, respectively.
-*     Gekka: Ichi and Yain: Ichi can be bought from Solby-Maholby in Norg.
+     Removed 2 DW traits (same as 75 era now).
+     Removed accuracy bonus traits (same as 75 era now).
+     Utsusemi: San has been removed from the drop tables and is once again 100 Job Points to learn.
+     Myoushu: Ichi and Kakka: Ichi cast times increased to 4 seconds.
+     Aisha: Ichi and Yurin: Ichi cast times increased to 2 seconds.
+     Yurin: Ichi is now Evasion Down (-20).
+     Kakka: Ichi is now Store TP (+10).
+     Gekka: Ichi and Yain: Ichi have been added. They are +/- 15 Enmity, respectively.
+     Gekka: Ichi and Yain: Ichi can be bought from Solby-Maholby in Norg.
 
 (2/23/2026)
 * The majority of Notorious Monsters now deal greatly increased magic damage based on retail testing. (This is just adding magic attack bonus to them)
