@@ -1,3 +1,6 @@
+(2/27/2026)
+* Added "Gain-" line of spells to WHM. These can be bought from Hasim in the magic shop in Lower Jeuno.
+
 (2/25/2026)
 * Improved the AI for trusts that stand back and keep distance when they pull aggro.
 * Max HP Boost / Yonin now keep targets HP at the same percent after adding the increased HP.
