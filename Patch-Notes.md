@@ -5,8 +5,7 @@
 * Evasion Bonus traits removed from BST
 * MAB trait removed from DRK
 * BST Evasion skill rank reverted to C (Era / Retail Accurate)
-
-Asylum and Stym
+* Stymie cooldown increased to 2 hours
 
 (2/25/2026)
 * Improved the AI for trusts that stand back and keep distance when they pull aggro.
