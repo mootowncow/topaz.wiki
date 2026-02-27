@@ -1,11 +1,12 @@
 (2/27/2026)
 * Added "Gain-" line of spells to WHM. These can be bought from Hasim in the magic shop in Lower Jeuno.
 * Asylum is now 2 hour cooldown and reverted to retail effects.
-* Mystic Boon reverted to era version. 1.0, 1.5, 2.0 ftP. 30% STR 50% MND
-* Evasion Bonus traits removed from BST
-* MAB trait removed from DRK
-* BST Evasion skill rank reverted to C (Era / Retail Accurate)
-* Stymie cooldown increased to 2 hours
+* Mystic Boon reverted to era version. 1.0, 1.5, 2.0 ftP. 30% STR 50% MND.
+* Evasion Bonus traits removed from BST.
+* Magic Burst Bonus trait removed from DRK.
+* MAB trait removed from DRK.
+* BST Evasion skill rank reverted to C (Era / Retail Accurate).
+* Stymie cooldown increased to 2 hours.
 
 (2/25/2026)
 * Improved the AI for trusts that stand back and keep distance when they pull aggro.
