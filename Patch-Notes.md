@@ -1,3 +1,7 @@
+(3/9/2026)
+* Added RDM to Swift Blade as Main Job only
+* Swift Blade now properly has 1.5 fTP on first hit
+
 (2/27/2026)
 * Added "Gain-" line of spells to WHM. These can be bought from Hasim in the magic shop in Lower Jeuno.
 * Asylum is now 2 hour cooldown and reverted to retail effects.
