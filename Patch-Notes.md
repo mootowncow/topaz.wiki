@@ -1,3 +1,6 @@
+(3/10/2026)
+* Improved Trusts AI involving LOS on master and mobs
+
 (3/9/2026)
 * Added RDM to Swift Blade as Main Job only
 * Swift Blade now properly has 1.5 fTP on first hit
