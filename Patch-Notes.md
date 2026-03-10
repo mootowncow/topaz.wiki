@@ -1,5 +1,6 @@
 (3/10/2026)
 * Improved Trusts AI involving LOS on master and mobs
+* Increased Enhancing Sword's damage to 44 (was 40).
 
 (3/9/2026)
 * Added RDM to Swift Blade as Main Job only
