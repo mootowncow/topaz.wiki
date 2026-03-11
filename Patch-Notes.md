@@ -1,5 +1,6 @@
 (3/11/2026)
-* Warping while trusts are out while solo now properly disbands your party
+* Warping while trusts are out while solo now properly disbands your party.
+* Occult Acumen no longer grants TP twice for certain spells.
 
 (3/10/2026)
 * Improved Trusts AI involving LOS on master and mobs
