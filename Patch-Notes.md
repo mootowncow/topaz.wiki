@@ -1,3 +1,6 @@
+(3/11/2026)
+* Warping while trusts are out while solo now properly disbands your party
+
 (3/10/2026)
 * Improved Trusts AI involving LOS on master and mobs
 * Increased Enhancing Sword's damage to 44 (was 40).
