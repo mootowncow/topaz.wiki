@@ -1,5 +1,7 @@
 (3/12/2026)
 * Improved trust AI when trying to cast Protectra/Shellra. This should help them not get "stuck" doing nothing.
+* Shikaree Z (Trust) now only uses Double Thrust and Penta Thrust. Her AI has been adjusted so she does not try to skillchain and goes immediately at 1k TP.
+
 (3/11/2026)
 * Warping while trusts are out while solo now properly disbands your party.
 * Occult Acumen no longer grants TP twice for certain spells.
