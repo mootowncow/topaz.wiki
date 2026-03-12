@@ -1,3 +1,5 @@
+(3/12/2026)
+* Improved trust AI when trying to cast Protectra/Shellra. This should help them not get "stuck" doing nothing.
 (3/11/2026)
 * Warping while trusts are out while solo now properly disbands your party.
 * Occult Acumen no longer grants TP twice for certain spells.
