@@ -1,5 +1,6 @@
 (3/13/2026)
-* Enspells and Spikes now benefit from more sources of magic accuracy. I.e. RDM element specific MACC merits, day/weather, merits/jp that grant MACC bonuses, etc
+* Enspells and Spikes now benefit from more sources of magic accuracy. I.e. RDM Elemental specific MACC merits, day/weather, merits/jp that grant MACC bonuses, etc
+* Removed duplicate calculations where RDM Elemental Specific MACC merits and BLU MACC merits were being applied twice.
 
 (3/12/2026)
 * Improved trust AI when trying to cast Protectra/Shellra. This should help them not get "stuck" doing nothing.
