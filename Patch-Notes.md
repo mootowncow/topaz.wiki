@@ -1,3 +1,6 @@
+(3/13/2026)
+* Enspells and Spikes now benefit from more sources of magic accuracy. I.e. RDM element specific MACC merits, day/weather, merits/jp that grant MACC bonuses, etc
+
 (3/12/2026)
 * Improved trust AI when trying to cast Protectra/Shellra. This should help them not get "stuck" doing nothing.
 * Shikaree Z (Trust) now only uses Double Thrust and Penta Thrust. Her AI has been adjusted so she does not try to skillchain and goes immediately at 1k TP.
