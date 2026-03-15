@@ -1,9 +1,10 @@
 (3/15/2026)
 * Improved Trusts movement logic when keeping distance from a target.
 * Sengikori is no longer applied on weaponskill misses.
+* Inundation animation has been corrected.
 
 (3/13/2026)
-* Enspells and Spikes now benefit from more sources of magic accuracy. I.e. RDM Elemental specific MACC merits, day/weather, merits/jp that grant MACC bonuses, etc
+* Enspells and Spikes now benefit from more sources of magic accuracy. I.e. RDM Elemental specific MACC merits, day/weather, merits/jp that grant MACC bonuses, etc.
 * Removed duplicate calculations where RDM Elemental specific MACC merits and BLU MACC merits were being applied twice.
 
 (3/12/2026)
