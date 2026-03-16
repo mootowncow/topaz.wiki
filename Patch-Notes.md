@@ -1,3 +1,8 @@
+(3/16/2026)
+* Sword Enhancement spell damage mods now only apply on that bonus damage with hits done by that weapon.
+
+* T2 Enspells damage reduced, but now lowers their specific resistance by 20 for 30 seconds.
+
 (3/15/2026)
 * Improved Trusts movement logic when keeping distance from a target.
 * Sengikori is no longer applied on weaponskill misses.
