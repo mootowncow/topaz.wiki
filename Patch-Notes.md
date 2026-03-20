@@ -1,3 +1,6 @@
+(3/20/2026)
+* Qultada's Phantom Roll logic has been greatly improved.
+
 (3/16/2026)
 * Sword Enhancement spell damage mods on weapons now only apply on that bonus damage with hits done by that weapon.
 * T2 Enspells damage reduced, but now lowers their specific resistance by 20 for 30 seconds.
