@@ -1,5 +1,6 @@
 (3/20/2026)
 * Qultada's Phantom Roll logic has been greatly improved.
+* Swift Blade and Tachi: Rana now have "Attack varies with TP" instead of "Accuracy varies with TP" TP mod. +10% / + 25% / +50%
 
 (3/16/2026)
 * Sword Enhancement spell damage mods on weapons now only apply on that bonus damage with hits done by that weapon.
