@@ -1,3 +1,7 @@
+(3/21/2026)
+*ToAU Augments system has been revamped and turned into a Reinforcement Points system.
+*    Visit the wiki page for more information: https://www.bg-wiki.com/ffxi/Shiyo_Server_Systems/ToAU_Augments
+
 (3/20/2026)
 * Qultada's Phantom Roll logic has been greatly improved.
 * Swift Blade and Tachi: Rana now have "Attack varies with TP" instead of "Accuracy varies with TP" TP mod. +10% / + 25% / +50%
