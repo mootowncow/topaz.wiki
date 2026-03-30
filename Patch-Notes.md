@@ -1,3 +1,6 @@
+(3/29/2026)
+*Brothers ENM Eldertaur now properly has MP to cast spells.
+
 (3/21/2026)
 *ToAU Augments system has been revamped and turned into a Reinforcement Points system.
 *    Visit the wiki page for more information: https://www.bg-wiki.com/ffxi/Shiyo_Server_Systems/ToAU_Augments
