@@ -1,5 +1,6 @@
-(4/5/2026)
+(4/6/2026)
 *Dynamis - Sandoria Odious / Arch NM's have had their power increased and bugs fixed.
+
 (3/29/2026)
 *Brothers ENM Eldertaur now properly has MP to cast spells.
 
