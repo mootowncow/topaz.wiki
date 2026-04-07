@@ -1,3 +1,6 @@
+(4/7/2026)
+*Increased Montiont Silverpiece drop rate from Dynamis - Sandoria Odious NMs.
+
 (4/6/2026)
 *Dynamis - Sandoria Odious / Arch NM's have had their power increased and bugs fixed.
 
