@@ -1,3 +1,10 @@
+(4/8/2026)
+*Assault "Excavation Duty" has been retuned.
+*Monk trusts no longer only WS while Boost is active.
+*BLU Spell tuning:
+*          Harden Shell reduced to 30s duration 
+*          Tourbillion / BIlgestorm MACC bonus reduced to 100
+
 (4/7/2026)
 *Increased Montiont Silverpiece drop rate from Dynamis - Sandoria Odious NMs.
 
