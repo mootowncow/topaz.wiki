@@ -1,21 +1,21 @@
 (4/8/2026)
-*Assault "Excavation Duty" has been retuned.
-*Monk trusts no longer only WS while Boost is active.
-*BLU Spell tuning:
+* Assault "Excavation Duty" has been retuned.
+* Monk trusts no longer only WS while Boost is active.
+* BLU Spell tuning:
 *          Harden Shell reduced to 30s duration 
 *          Tourbillion / BIlgestorm MACC bonus reduced to 100
 
 (4/7/2026)
-*Increased Montiont Silverpiece drop rate from Dynamis - Sandoria Odious NMs.
+* Increased Montiont Silverpiece drop rate from Dynamis - Sandoria Odious NMs.
 
 (4/6/2026)
-*Dynamis - Sandoria Odious / Arch NM's have had their power increased and bugs fixed.
+* Dynamis - Sandoria Odious / Arch NM's have had their power increased and bugs fixed.
 
 (3/29/2026)
-*Brothers ENM Eldertaur now properly has MP to cast spells.
+* Brothers ENM Eldertaur now properly has MP to cast spells.
 
 (3/21/2026)
-*ToAU Augments system has been revamped and turned into a Reinforcement Points system.
+* ToAU Augments system has been revamped and turned into a Reinforcement Points system.
 *    Visit the wiki page for more information: https://www.bg-wiki.com/ffxi/Shiyo_Server_Systems/ToAU_Augments
 
 (3/20/2026)
