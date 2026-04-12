@@ -1,3 +1,6 @@
+(4/12/2026)
+* (BLU) CA / BA cooldown increased to 2m (retail accurate - was 1m)
+
 (4/8/2026)
 * Assault "Excavation Duty" has been retuned.
 * Monk trusts no longer only WS while Boost is active.
