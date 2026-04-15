@@ -1,7 +1,8 @@
 (4/15/2026)
 * Blue magic Bloodrake attack bonus reduced to 2x (was 5x).
+
 (4/12/2026)
-* Chain Affinity / Burst Affinity cooldown increased to 2m (retail accurate - was 1m)
+* Chain Affinity / Burst Affinity cooldown increased to 2m (retail accurate - was 1m).
 
 (4/8/2026)
 * Assault "Excavation Duty" has been retuned.
