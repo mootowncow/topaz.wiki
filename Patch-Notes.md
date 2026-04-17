@@ -1,3 +1,6 @@
+(4/17/2026)
+* Blue magic Bloodrake attack bonus reduced to 1.5x (was 2x).
+
 (4/15/2026)
 * Blue magic Bloodrake attack bonus reduced to 2x (was 5x).
 
