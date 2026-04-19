@@ -1,9 +1,14 @@
+(4/19/2026)
+* BLU magic spell Barbed Crescent tuning 
+ *          Attack bonus reduced to 1.5 (was 1.75). 
+ *          Ftp changed to 2.5 / 2.7 / 3.0 (was 3.0, 3.2, 3.5).
+
 (4/18/2026)
 * Kupipi, Shantotto, and Adelheid now stand 18 yards from enemies (was 12-15). 
 * Elivira now stands 16 yards (was 12).
 
 (4/17/2026)
-* Blue magic Bloodrake attack bonus reduced to 1.5x (was 2x).
+* Blue magic spell Bloodrake attack bonus reduced to 1.5x (was 2x).
 
 (4/15/2026)
 * Blue magic Bloodrake attack bonus reduced to 2x (was 5x).
