@@ -1,5 +1,6 @@
 (4/18/2026)
-* Kupipi, Shantotto, Adelheid and Elvira now stand 20 yards from enemies (was 12-15).
+* Kupipi, Shantotto, and Adelheid now stand 18 yards from enemies (was 12-15). 
+* Elivira now stands 16 yards (was 12).
 
 (4/17/2026)
 * Blue magic Bloodrake attack bonus reduced to 1.5x (was 2x).
