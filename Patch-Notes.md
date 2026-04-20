@@ -1,3 +1,7 @@
+(4/20/2026)
+* Geomancy auras should no longer crash the server.
+* Geomancy has been completely rewritten with correct formulas for Sylvie (Trust) spells.
+
 (4/19/2026)
 * BLU magic spell Barbed Crescent tuning 
  *          Attack bonus reduced to 1.5 (was 1.75). 
