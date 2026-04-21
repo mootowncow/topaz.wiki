@@ -1,3 +1,6 @@
+(4/21/2026)
+* BLU can now learn Dream Flower (lvl 75).
+
 (4/20/2026)
 * Geomancy auras should no longer crash the server.
 * Geomancy has been completely rewritten with correct formulas for Sylvie (Trust) spells.
