@@ -1,5 +1,6 @@
 (4/22/2026)
 * Koru-Moru (Trust) now uses composure, has increased enhancing duration at level 75, has enhanced fast cast via RDM AF / Relic and has access to Inundaiton and Addle.
+ * Paralyze II / Slow II / Blind II / Phalanx II used by non-players is now at 5/5 Merit potency.
 
 (4/21/2026)
 * BLU can now learn Dream Flower (lvl 75).
