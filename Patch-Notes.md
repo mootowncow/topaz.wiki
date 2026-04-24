@@ -1,5 +1,5 @@
 (4/23/2026)
-*  Cocoon / Triumphet Roar duration changed to 90s
+*  Cocoon / Triumphet Roar duration reduced to 90s.
 
 (4/22/2026)
 * Koru-Moru (Trust) now uses composure, has increased enhancing duration at level 75, has enhanced fast cast via RDM AF / Relic and has access to Inundaiton and Addle.
