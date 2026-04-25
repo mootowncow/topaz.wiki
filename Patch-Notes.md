@@ -1,3 +1,6 @@
+(4/25/2026)
+* Third Eye no longer requires facing the target (retail accurate).
+
 (4/24/2026)
 * Elivira (Trust) standback range set back to 12.
 
