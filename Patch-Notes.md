@@ -1,3 +1,9 @@
+(4/27/2026)
+* Haste II and Flurry II removed off players. 
+* Removed Store TP off of Auspice.
+* Adloquium is now 10 TP/tick Regain scaling up to 50 TP/tick at 300 Enhancing magic skill.
+* Animating wail to 15% Haste (retail accurate)
+
 (4/25/2026)
 * Third Eye no longer requires facing the target (retail accurate).
 
